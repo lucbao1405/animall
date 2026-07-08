@@ -1,0 +1,14 @@
+D:\IGD\animall\bin\Debug\net10.0\animall.exe
+D:\IGD\animall\bin\Debug\net10.0\animall.deps.json
+D:\IGD\animall\bin\Debug\net10.0\animall.runtimeconfig.json
+D:\IGD\animall\bin\Debug\net10.0\animall.dll
+D:\IGD\animall\bin\Debug\net10.0\animall.pdb
+D:\IGD\animall\obj\Debug\net10.0\animall.GeneratedMSBuildEditorConfig.editorconfig
+D:\IGD\animall\obj\Debug\net10.0\animall.AssemblyInfoInputs.cache
+D:\IGD\animall\obj\Debug\net10.0\animall.AssemblyInfo.cs
+D:\IGD\animall\obj\Debug\net10.0\animall.csproj.CoreCompileInputs.cache
+D:\IGD\animall\obj\Debug\net10.0\animall.dll
+D:\IGD\animall\obj\Debug\net10.0\refint\animall.dll
+D:\IGD\animall\obj\Debug\net10.0\animall.pdb
+D:\IGD\animall\obj\Debug\net10.0\animall.genruntimeconfig.cache
+D:\IGD\animall\obj\Debug\net10.0\ref\animall.dll
